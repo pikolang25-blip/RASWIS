@@ -1,0 +1,93 @@
+{% extends "base.html" %}
+
+{% block title %}
+RASWIS BIMBEL
+{% endblock %}
+
+{% block content %}
+
+<section class="hero">
+
+    <div class="hero-left">
+
+        <span class="badge">Platform Simulasi Psikotes Profesional</span>
+
+        <h1>
+            Wujudkan Impianmu<br>
+            Bersama <span>RASWIS BIMBEL</span>
+        </h1>
+
+        <p class="subtitle">
+            Persiapkan dirimu menghadapi seleksi POLRI, TNI, CPNS,
+            BUMN, maupun Psikotes Perusahaan Swasta dengan ribuan
+            soal yang selalu diperbarui.
+        </p>
+
+        <div class="motto">
+            ❝ Bermimpilah Besar dan Jangan Takut Gagal.
+            Setiap Hari Adalah Kesempatan Baru
+            untuk Menjadi Lebih Baik. ❞
+        </div>
+
+        <div class="cards">
+
+            <div class="card" onclick="showLogin()">
+                <div class="emoji">👮</div>
+                <h3>POLRI</h3>
+                <p>Simulasi Psikotes POLRI</p>
+            </div>
+
+            <div class="card" onclick="showLogin()">
+                <div class="emoji">🎖️</div>
+                <h3>TNI</h3>
+                <p>Simulasi Psikotes TNI</p>
+            </div>
+
+            <div class="card" onclick="showLogin()">
+                <div class="emoji">🏛️</div>
+                <h3>CPNS</h3>
+                <p>Simulasi Psikotes CPNS</p>
+            </div>
+
+            <div class="card" onclick="showLogin()">
+                <div class="emoji">🏢</div>
+                <h3>BUMN</h3>
+                <p>Simulasi Psikotes BUMN</p>
+            </div>
+
+        </div>
+
+    </div>
+
+    <div class="hero-right">
+
+        <img src="{{ url_for('static', filename='images/logo.png') }}" alt="Logo RASWIS">
+
+    </div>
+
+</section>
+
+<div id="popup-login" class="popup">
+
+    <div class="popup-content">
+
+        <h2>Selamat Datang</h2>
+
+        <p>
+            Untuk memulai simulasi,
+            silakan Login atau Daftar terlebih dahulu.
+        </p>
+
+        <button class="btn-primary">
+            Login
+        </button>
+
+        <button class="btn-secondary">
+            Daftar
+        </button>
+
+    </div>
+
+</div>
+
+{% endblock %}
